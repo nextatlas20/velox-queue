@@ -24,3 +24,6 @@ class Scheduler:
         while self._heap and self._heap[0][0] <= now:
             _, _, task_name, kwargs = heapq.heappop(self._heap)
             self.queue.enqueue(task_name, **kwargs)
+
+
+CRON_PARSER_ENABLED = True
