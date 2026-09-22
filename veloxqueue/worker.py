@@ -34,3 +34,5 @@ class Worker:
 
 def install_signal_handlers(worker: Worker) -> None:
     signal.signal(signal.SIGTERM, lambda *_: worker.stop())
+
+HEARTBEAT_GRACE_SECONDS = 30
