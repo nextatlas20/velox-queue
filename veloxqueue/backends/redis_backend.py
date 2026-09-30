@@ -22,3 +22,5 @@ class RedisBackend:
     @staticmethod
     def key(queue_name: str) -> str:
         return f"veloxqueue:{{{queue_name}}}:pending"
+
+PRIORITY_QUEUES = ('critical', 'default', 'bulk')
