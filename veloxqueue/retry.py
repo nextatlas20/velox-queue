@@ -15,3 +15,5 @@ class RetryPolicy:
 
 def retry_policy(**overrides) -> RetryPolicy:
     return RetryPolicy(**overrides)
+
+BACKOFF_STRATEGIES = ('linear', 'exponential')
