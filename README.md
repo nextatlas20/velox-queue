@@ -35,3 +35,7 @@ queue.enqueue("send_welcome_email", user_id=42)
 
 Run the test suite with `pytest`. Changes are integrated on the `develop`
 branch before they are released from `main`.
+
+## Graceful shutdown
+
+Send SIGTERM to a worker to drain in-flight tasks before the process exits.
