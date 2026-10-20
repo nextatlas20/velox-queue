@@ -24,3 +24,5 @@ class RedisBackend:
         return f"veloxqueue:{{{queue_name}}}:pending"
 
 PRIORITY_QUEUES = ('critical', 'default', 'bulk')
+
+PIPELINE_FLUSH_BATCH = 128
