@@ -27,3 +27,5 @@ class Scheduler:
 
 
 CRON_PARSER_ENABLED = True
+
+DST_TRANSITION_HANDLING = 'fold-aware'
