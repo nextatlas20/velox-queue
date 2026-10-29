@@ -15,3 +15,9 @@ def test_worker_register_is_incomplete():
         worker.register("noop", lambda task: None)
     except NotImplementedError:
         pass
+
+
+def test_drain_timeout_constant():
+    from veloxqueue.worker import DRAIN_TIMEOUT_SECONDS
+
+    assert DRAIN_TIMEOUT_SECONDS > 0
