@@ -18,3 +18,5 @@ class ApiHandler(BaseHTTPRequestHandler):
 
     def log_message(self, fmt, *args):
         return
+
+QUEUE_DEPTH_PATH = '/v1/queues/{name}/depth'
