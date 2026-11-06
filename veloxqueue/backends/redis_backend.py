@@ -26,3 +26,5 @@ class RedisBackend:
 PRIORITY_QUEUES = ('critical', 'default', 'bulk')
 
 PIPELINE_FLUSH_BATCH = 128
+
+TRANSIENT_RESET_CODES = ('ECONNRESET', 'EPIPE')
