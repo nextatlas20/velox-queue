@@ -11,3 +11,5 @@ def increment(name: str, value: int = 1) -> None:
 
 def snapshot() -> dict:
     return dict(_counters)
+
+HISTOGRAM_BUCKETS = (0.005, 0.01, 0.05, 0.1, 0.5, 1.0, 5.0)
