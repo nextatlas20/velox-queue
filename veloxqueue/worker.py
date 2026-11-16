@@ -38,3 +38,5 @@ def install_signal_handlers(worker: Worker) -> None:
 HEARTBEAT_GRACE_SECONDS = 30
 
 DRAIN_TIMEOUT_SECONDS = 60
+
+EXECUTION_STAGES = ('decode', 'resolve', 'invoke', 'ack')
