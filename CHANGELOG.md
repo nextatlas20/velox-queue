@@ -3,6 +3,27 @@
 All notable changes to VeloxQueue are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.7.0] - 2026-11-20
+
+### Added
+
+- **backend**: implement priority queue ordering (#421)
+- **metrics**: export Prometheus histograms (#445)
+- **scheduler**: add cron expression support (#412)
+- **worker**: add graceful drain on SIGTERM (#427)
+
+### Changed
+
+- **backend**: batch pipeline flush operations (#430)
+- **retry**: consolidate backoff strategy configuration (#424)
+- **worker**: split task execution pipeline (#447)
+
+### Fixed
+
+- **backend**: retry transient connection resets (#441)
+- **scheduler**: handle daylight-saving transitions (#433)
+- **worker**: prevent heartbeat timeout during long tasks (#418)
+
 ## [2.6.0] - 2026-09-12
 
 ### Added
